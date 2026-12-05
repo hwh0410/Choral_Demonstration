@@ -1,6 +1,6 @@
 # Choral Demonstration 聖歌隊曲譜庫
 
-V1.2 收錄《歡欣讚美27》八首曲目，提供原曲搜尋、出版試聽連結、影片預覽、JSON 匯出及 YouTube 播放清單建立。
+V1.3 收錄《歡欣讚美27》八首曲目，提供原曲搜尋、出版試聽連結、影片預覽、JSON 匯出及 YouTube 播放清單建立。
 
 ## 部署
 在 GitHub Settings → Pages → Build and deployment 選擇 Deploy from a branch，main / (root)，Save。
@@ -15,12 +15,15 @@ V1.2 收錄《歡欣讚美27》八首曲目，提供原曲搜尋、出版試聽�
 6. 若加入途中失敗，網站保留已建立清單的連結，避免重複建立。
 
 ## 限制
-- 目前只提供第27集；六首影片已由使用者確認並寫入正式曲庫；其餘兩首保留原版試聽。站內搜尋結果仍只是候選。
+- 目前只提供第27集；六首影片已由使用者確認並寫入正式曲庫；其餘兩首 YouTube 影片待補。站內搜尋結果仍只是候選。
 - Client ID 與影片網址儲存於本機瀏覽器，短期權杖僅保留於記憶體，匯出可備份；沒有跨裝置同步。
 - OAuth 必須由使用者設定及授權，尚未進行真實帳號端到端測試。
 - 不提供未授權樂譜、錄音或歌詞。
 
-## V1.2 曲庫
+## V1.3 曲庫
 - `data/catalog.json`：曲集索引（目前一冊）。
-- `data/books/rejoice-praise-27.json`：八首曲目、六首正式影片與兩首 audio_only。網站直接載入此檔案，預設勾選六首正式影片；臨時選取不會更改 GitHub 正式資料。
+- `data/books/rejoice-praise-27.json`：八首曲目、六首正式影片與兩首 youtube_pending。網站直接載入此檔案，預設勾選六首正式影片；臨時選取不會更改 GitHub 正式資料。
 - 多曲集選擇介面尚未完成。OAuth 仍為短期授權。
+
+## YouTube 優先流程
+已確認影片直接播放；待補曲目提供英文曲名與作編曲者的可編輯 YouTube 搜尋入口，不需 OAuth。出版社來源只保留於曲庫。手動補入影片可加入本次清單，但不會修改 GitHub 正式確認狀態。專案固定指示見 [PROJECT_INSTRUCTIONS.md](PROJECT_INSTRUCTIONS.md)。
