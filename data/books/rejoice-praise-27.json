@@ -16,8 +16,10 @@
       "source": "https://giamusic.com/resource/clap-your-hands-all-ye-people-satb-anthem-10-4719l",
       "videoId": null,
       "youtubeUrl": null,
-      "status": "audio_only",
-      "confirmation": "user"
+      "status": "youtube_pending",
+      "confirmation": "pending_video",
+      "searchQuery": "Clap Your Hands, All Ye People! Victor C. Johnson",
+      "previousDecision": "user retained source for reference on 2026-12-05"
     },
     {
       "number": 2,
@@ -32,7 +34,8 @@
       "videoId": "D6-5uZ1nutU",
       "youtubeUrl": "https://www.youtube.com/watch?v=D6-5uZ1nutU",
       "status": "user_confirmed",
-      "confirmation": "user"
+      "confirmation": "user",
+      "searchQuery": "Sing a New Alleluia! Michael Barrett"
     },
     {
       "number": 3,
@@ -47,7 +50,8 @@
       "videoId": "RYWHyBltk74",
       "youtubeUrl": "https://www.youtube.com/watch?v=RYWHyBltk74",
       "status": "user_confirmed",
-      "confirmation": "user"
+      "confirmation": "user",
+      "searchQuery": "Praise the Lord of Love Mary McDonald"
     },
     {
       "number": 4,
@@ -62,7 +66,8 @@
       "videoId": "A0-a9NQvgU8",
       "youtubeUrl": "https://www.youtube.com/watch?v=A0-a9NQvgU8",
       "status": "user_confirmed",
-      "confirmation": "user"
+      "confirmation": "user",
+      "searchQuery": "Fix Your Eyes on Christ Brad Nix"
     },
     {
       "number": 5,
@@ -76,8 +81,10 @@
       "source": "https://social.lorenz.com/shop/church-choral/anthems/it-was-for-love",
       "videoId": null,
       "youtubeUrl": null,
-      "status": "audio_only",
-      "confirmation": "user"
+      "status": "youtube_pending",
+      "confirmation": "pending_video",
+      "searchQuery": "It Was for Love Tom Fettke",
+      "previousDecision": "user retained source for reference on 2026-12-05"
     },
     {
       "number": 6,
@@ -92,7 +99,8 @@
       "videoId": "KryFoPApd44",
       "youtubeUrl": "https://www.youtube.com/watch?v=KryFoPApd44",
       "status": "user_confirmed",
-      "confirmation": "user"
+      "confirmation": "user",
+      "searchQuery": "Break the Bread, Pour the Wine Mark Hayes Pamela Stewart"
     },
     {
       "number": 7,
@@ -107,7 +115,8 @@
       "videoId": "FQYR99pDqFA",
       "youtubeUrl": "https://www.youtube.com/watch?v=FQYR99pDqFA",
       "status": "user_confirmed",
-      "confirmation": "user"
+      "confirmation": "user",
+      "searchQuery": "Come, Holy Spirit, I Pray Lloyd Larson"
     },
     {
       "number": 8,
@@ -122,7 +131,8 @@
       "videoId": "OWjUKUFr-lU",
       "youtubeUrl": "https://www.youtube.com/watch?v=OWjUKUFr-lU",
       "status": "user_confirmed",
-      "confirmation": "user"
+      "confirmation": "user",
+      "searchQuery": "Behold, I Stand at the Door Brad Nix Pamela Stewart"
     }
   ]
 }
