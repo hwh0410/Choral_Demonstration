@@ -27,3 +27,6 @@ V1.3 收錄《歡欣讚美27》八首曲目，提供原曲搜尋、出版試聽�
 
 ## YouTube 優先流程
 已確認影片直接播放；待補曲目提供英文曲名與作編曲者的可編輯 YouTube 搜尋入口，不需 OAuth。出版社來源只保留於曲庫。手動補入影片可加入本次清單，但不會修改 GitHub 正式確認狀態。專案固定指示見 [PROJECT_INSTRUCTIONS.md](PROJECT_INSTRUCTIONS.md)。
+
+## V1.4 Google Apps Script（待部署）
+新版源碼位於 `gas/`，採登入者身分執行，Google 原生授權，不自行保存權杖。支援多曲集索引、頻道確認、正式影片預選及手動補入。部署步驟見 [gas/DEPLOY.md](gas/DEPLOY.md)。部署完成後將真實 `/exec` 網址寫入 `data/platform.json`，GitHub Pages 才顯示新版入口。V1.3 仍可使用；尚未完成 Google 授權、正式部署及跨帳號測試。
